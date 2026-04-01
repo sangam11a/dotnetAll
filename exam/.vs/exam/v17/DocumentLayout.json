@@ -1,0 +1,369 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sanga\\source\\repos\\exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\business.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\business.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\ledger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\repository\\implementation\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\repository\\implementation\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sanga\\source\\repos\\exam\\exam\\Migrations\\20250716061325_third.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:exam\\Migrations\\20250716061325_third.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sanga\\source\\repos\\exam\\exam\\Migrations\\20250716061037_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:exam\\Migrations\\20250716061037_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\exam.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\exam.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\repository\\interface\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\repository\\interface\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\modeldtointerface\\login\\ilogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\modeldtointerface\\login\\ilogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\modeldtos\\login\\createlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\modeldtos\\login\\createlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|c:\\users\\sanga\\source\\repos\\exam\\exam\\models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8E930D-C7BD-477A-93CE-A2398F55D832}|exam\\exam.csproj|solutionrelative:exam\\models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoiceItem.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\InvoiceItem.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\InvoiceItem.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\InvoiceItem.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\InvoiceItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:58:22.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Invoice.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Invoice.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:57:56.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ledger.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Ledger.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Ledger.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Ledger.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Ledger.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:55:53.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Account.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:54:33.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Transaction.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:47:17.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Business.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Business.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Business.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Business.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Business.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:43:52.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Repository\\Implementation\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "exam\\Repository\\Implementation\\LoginRepository.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Repository\\Implementation\\LoginRepository.cs",
+              "RelativeToolTip": "exam\\Repository\\Implementation\\LoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T05:44:20.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "exam.http",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\exam.http",
+              "RelativeDocumentMoniker": "exam\\exam.http",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\exam.http",
+              "RelativeToolTip": "exam\\exam.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-16T06:08:30.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "exam\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "exam\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T03:49:13.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Program.cs",
+              "RelativeDocumentMoniker": "exam\\Program.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Program.cs",
+              "RelativeToolTip": "exam\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T03:43:10.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "exam\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "exam\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T03:21:37.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250716061037_second.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Migrations\\20250716061037_second.cs",
+              "RelativeDocumentMoniker": "exam\\Migrations\\20250716061037_second.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Migrations\\20250716061037_second.cs",
+              "RelativeToolTip": "exam\\Migrations\\20250716061037_second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:10:37.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ILoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\ModelDtoInterface\\Login\\ILoginDTO.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\ModelDtoInterface\\Login\\ILoginDTO.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\ModelDtoInterface\\Login\\ILoginDTO.cs",
+              "RelativeToolTip": "exam\\Models\\ModelDtoInterface\\Login\\ILoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T04:45:42.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ILoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Repository\\Interface\\ILoginRepository.cs",
+              "RelativeDocumentMoniker": "exam\\Repository\\Interface\\ILoginRepository.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Repository\\Interface\\ILoginRepository.cs",
+              "RelativeToolTip": "exam\\Repository\\Interface\\ILoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T05:43:19.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateLoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\ModelDTOs\\Login\\CreateLoginDTO.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\ModelDTOs\\Login\\CreateLoginDTO.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\ModelDTOs\\Login\\CreateLoginDTO.cs",
+              "RelativeToolTip": "exam\\Models\\ModelDTOs\\Login\\CreateLoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T04:44:30.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\appsettings.json",
+              "RelativeDocumentMoniker": "exam\\appsettings.json",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\appsettings.json",
+              "RelativeToolTip": "exam\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-16T03:36:19.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Role.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T03:20:52.107Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250716061325_third.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Migrations\\20250716061325_third.cs",
+              "RelativeDocumentMoniker": "exam\\Migrations\\20250716061325_third.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Migrations\\20250716061325_third.cs",
+              "RelativeToolTip": "exam\\Migrations\\20250716061325_third.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T06:13:25.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "exam\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "exam\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T04:59:42.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Login.cs",
+              "RelativeDocumentMoniker": "exam\\Models\\Entities\\Login.cs",
+              "ToolTip": "C:\\Users\\sanga\\source\\repos\\exam\\exam\\Models\\Entities\\Login.cs",
+              "RelativeToolTip": "exam\\Models\\Entities\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T03:22:16.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

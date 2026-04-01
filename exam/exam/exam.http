@@ -1,0 +1,8 @@
+@exam_HostAddress = http://localhost:5270
+
+
+
+GET {{exam_HostAddress}}/api/login/
+Accept: application/json
+
+###

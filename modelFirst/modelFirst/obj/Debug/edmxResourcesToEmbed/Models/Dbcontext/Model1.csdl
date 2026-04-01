@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema xmlns="http://schemas.microsoft.com/ado/2009/11/edm" xmlns:cg="http://schemas.microsoft.com/ado/2006/04/codegeneration" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" Namespace="Model1" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" annotation:UseStrongSpatialTypes="false">
+  <EntityContainer Name="Model1Container" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Genres" EntityType="Model1.Genres" />
+    <EntitySet Name="Albums" EntityType="Model1.Album" />
+    <EntitySet Name="Artists" EntityType="Model1.Artists" />
+    <AssociationSet Name="GenresAlbum" Association="Model1.GenresAlbum">
+      <End Role="Genres" EntitySet="Genres" />
+      <End Role="Album" EntitySet="Albums" />
+    </AssociationSet>
+    <AssociationSet Name="ArtistsAlbum" Association="Model1.ArtistsAlbum">
+      <End Role="Artists" EntitySet="Artists" />
+      <End Role="Album" EntitySet="Albums" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="Genres">
+    <Key>
+      <PropertyRef Name="GenreId" />
+    </Key>
+    <Property Name="GenreId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" />
+    <Property Name="Description" Type="String" Nullable="false" />
+    <NavigationProperty Name="Album" Relationship="Model1.GenresAlbum" FromRole="Genres" ToRole="Album" />
+    <Property Name="AlbumAlbumId" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Album">
+    <Key>
+      <PropertyRef Name="AlbumId" />
+    </Key>
+    <Property Name="AlbumId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" Nullable="false" />
+    <Property Name="Price" Type="String" Nullable="false" />
+    <Property Name="AlbumArtUrl" Type="String" Nullable="false" />
+    <Property Name="GenreId" Type="String" Nullable="false" />
+    <Property Name="ArtistId" Type="String" Nullable="false" />
+    <NavigationProperty Name="Genres" Relationship="Model1.GenresAlbum" FromRole="Album" ToRole="Genres" />
+    <NavigationProperty Name="Artist" Relationship="Model1.ArtistsAlbum" FromRole="Album" ToRole="Artists" />
+    <Property Name="ArtistsArtistId" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Artists">
+    <Key>
+      <PropertyRef Name="ArtistId" />
+    </Key>
+    <Property Name="ArtistId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" />
+    <NavigationProperty Name="Albums" Relationship="Model1.ArtistsAlbum" FromRole="Artists" ToRole="Album" />
+  </EntityType>
+  <Association Name="GenresAlbum">
+    <End Type="Model1.Genres" Role="Genres" Multiplicity="*" />
+    <End Type="Model1.Album" Role="Album" Multiplicity="1" />
+    <ReferentialConstraint>
+      <Principal Role="Album">
+        <PropertyRef Name="AlbumId" />
+      </Principal>
+      <Dependent Role="Genres">
+        <PropertyRef Name="AlbumAlbumId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="ArtistsAlbum">
+    <End Type="Model1.Artists" Role="Artists" Multiplicity="1" />
+    <End Type="Model1.Album" Role="Album" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Artists">
+        <PropertyRef Name="ArtistId" />
+      </Principal>
+      <Dependent Role="Album">
+        <PropertyRef Name="ArtistsArtistId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

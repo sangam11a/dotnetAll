@@ -1,0 +1,85 @@
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\MVC lab view.dll.config
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\MVC lab view.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\MVC lab view.pdb
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\csc.exe
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\csc.exe.config
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\csc.rsp
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\csi.exe
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\csi.exe.config
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\csi.rsp
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.AppContext.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Console.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.IO.Compression.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Net.Http.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Net.Sockets.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.ValueTuple.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Xml.XPath.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\vbc.exe
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\vbc.exe.config
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\vbc.rsp
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\VBCSCompiler.exe
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Antlr3.Runtime.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Newtonsoft.Json.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Helpers.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Mvc.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Optimization.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Razor.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.WebPages.Deployment.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.WebPages.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.WebPages.Razor.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\WebGrease.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Helpers.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Mvc.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Optimization.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.Razor.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.WebPages.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.WebPages.Deployment.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Web.WebPages.Razor.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Newtonsoft.Json.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Antlr3.Runtime.pdb
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\obj\Debug\MVC lab view.csproj.AssemblyReference.cache
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\obj\Debug\MVC lab view.csproj.CoreCompileInputs.cache
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\obj\Debug\MVC lab view.csproj.CopyComplete
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\obj\Debug\MVC lab view.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\obj\Debug\MVC lab view.pdb
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\EntityFramework.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\EntityFramework.SqlServer.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Data.SqlClient.dll
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\EntityFramework.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\EntityFramework.SqlServer.xml
+C:\Users\sanga\source\repos\MVC lab view\MVC lab view\bin\System.Data.SqlClient.xml

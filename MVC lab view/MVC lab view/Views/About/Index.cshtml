@@ -1,0 +1,52 @@
+﻿
+@{
+    ViewBag.Title = "About me sangam";
+}
+
+<h2>This is about page and I am testing views of dot net app.</h2>
+
+@model IEnumerable<MVC_lab_view.Models.Product>
+    
+<h2>index</h2>
+<p>
+    @Html.ActionLink("Create New ", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Price)
+        </th>
+        <th>
+           Action
+        </th>
+    </tr>
+    @foreach(var item in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem=>item.Name)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Price)
+                    </td>
+                    <td>
+                        @Html.ActionLink("Edit","Edit", new {id = item.Id})
+                        @Html.ActionLink("Details","Details", new {id = item.Id})
+                        @Html.ActionLink("Delete", "Delete" , new { id = item.Id})
+                    </td>
+                </tr>
+            }
+</table>
+<input type="text" name="firstname" id ="firstname"/>
+<br/>
+@Html.TextBox("firstname")
+</br>
+@Html.TextBox("firstname","jon")
+<section>
+    @Html.Partial("_LoginPartial")
+</section>
+
+@*@Html.ActionLink("Click here to view phone number","display",)*@
